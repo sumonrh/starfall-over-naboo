@@ -1,0 +1,14 @@
+# Godot 4+ import & editor cache
+.godot/
+
+# Compiled binaries (over GitHub's 100 MB file limit — distributed via Releases)
+dist/*.exe
+dist/*.pck
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
